@@ -1,4 +1,4 @@
-# Hi there 👋
+# Hi there 
 
 I'm **Niharika Mahesh Veerappa**, a Graduate Student at **Northeastern University** pursuing my **Master’s in Applied Machine Intelligence**.
 
